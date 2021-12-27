@@ -1,11 +1,11 @@
-## Getting started
+[[Getting started]]
 
-## Inviting others
+Inviting others
 
-## Accepting an invitation
+Accepting an invitation
 
-## Creating a group
+Creating a group
 
-## Posting messages
+Posting messages
 
-## Exporting
+Exporting
