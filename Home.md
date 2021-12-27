@@ -1,3 +1,5 @@
+Welcome to Tact user guide.
+
 [[Getting started]]
 
 Inviting others
