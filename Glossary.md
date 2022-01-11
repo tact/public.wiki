@@ -1,6 +1,4 @@
-# Tact Glossary
-
-## Candidates
+## Term Candidates
 
 <!-- Add any other terms here that you think we need to clarify or define -->
 
@@ -22,33 +20,6 @@
 > If you tap Start, they will receive a request to start a chat with you.
 
 ## Tact Terms
-
-<!-- MarkdownTOC levels="3" -->
-
-- [archive](#archive)
-- [~~avatar~~](#avatar)
-- [chat](#chat)
-- [chat list](#chat-list)
-- [contacts](#contacts)
-- [icon](#icon)
-- [~~image~~](#image)
-- [in Tact](#in-tact)
-- [~~log in~~](#log-in)
-- [member](#member)
-- [mute](#mute)
-- [on Tact](#on-tact)
-- [owner](#owner)
-- [participant](#participant)
-- [~~photo~~](#photo)
-- [picture](#picture)
-- [profile](#profile)
-- [profile picture](#profile-picture)
-- [Settings](#settings)
-- [sign in](#sign-in)
-- [sync indicator](#sync-indicator)
-- [unmute](#unmute)
-
-<!-- /MarkdownTOC -->
 
 ### archive
 
