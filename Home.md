@@ -8,6 +8,6 @@ Accepting an invitation
 
 Creating a group
 
-Posting messages
+[[Posting messages]]
 
 Exporting
