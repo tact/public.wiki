@@ -1,15 +1,15 @@
 Welcome to Tact user guide.
 
-[[Getting started]]
+[[1. Getting started]]
 
-[[Direct Messages]]
+[[2. Direct Messages]]
 
-Inviting others
+[[3. Group chats]]
 
-Accepting an invitation
+[[4. Accepting an invitation]]
 
-Creating a group
+[[5. Posting messages]]
 
-[[Posting messages]]
+[[6. Working with chat list]]
 
 Exporting
