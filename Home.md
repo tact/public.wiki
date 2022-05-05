@@ -12,4 +12,4 @@ Welcome to Tact user guide.
 
 [[6. Working with chat list]]
 
-Exporting
+[[7. Exporting]]
