@@ -23,9 +23,7 @@
 
 ### archive
 
-_(Planned)_
-
-Archiving a conversation removes it from the chat list and moves it to the archive. Archived conversations are restored to the chat list when new messages.
+Archiving a conversation removes it from the active chat list and moves it to the archive. Archived conversations are restored to the chat list when new messages arrive, or when you post something yourself.
 
 ### ~~avatar~~
 
@@ -41,7 +39,7 @@ In the Tact UI, chat content appears in a secondary pane when a chat is selected
 
 UI view that shows the list of active (non-archived) conversations.
 
-- On macOS and iPadOS _(later)_, the chat list appears in a sidebar on the left. 
+- On macOS and iPadOS, the chat list appears in a sidebar on the left. 
 - On iOS, the chat list is the default (parent) view from which other views like chats and action sheets are opened.
 
 ### contacts
