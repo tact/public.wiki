@@ -13,3 +13,5 @@ Welcome to Tact user guide.
 [[6. Working with chat list]]
 
 [[7. Exporting]]
+
+[[8. Settings]]
