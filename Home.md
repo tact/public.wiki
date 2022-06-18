@@ -15,3 +15,5 @@ Welcome to Tact user guide.
 [[7. Exporting]]
 
 [[8. Settings]]
+
+[[Glossary]]
