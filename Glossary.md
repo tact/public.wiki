@@ -14,8 +14,7 @@
 
 ## Open questions
 
-- [ ] Directionality of invitations
-      - Invite vs. "request to start chat"
+- [ ] Directionality of invitations (invite vs. “request to start chat”)
 
 > If you tap Start, they will receive a request to start a chat with you.
 
@@ -39,16 +38,16 @@ In the Tact UI, chat content appears in a secondary pane when a chat is selected
 
 UI view that shows the list of active (non-archived) conversations.
 
-- On macOS and iPadOS, the chat list appears in a sidebar on the left. 
+- On macOS and iPadOS, the chat list appears in a sidebar on the left.
 - On iOS, the chat list is the default (parent) view from which other views like chats and action sheets are opened.
 
 ### contacts
 
-People you’re connected to on Tact. These are people you share at least one chat with. Provide context to avoid confusion with the system address book. 
+People you’re connected to on Tact. These are people you share at least one chat with. Provide context to avoid confusion with the system address book.
 
 ### icon
 
-Use only to refer to the Tact app icon. 
+Use only to refer to the Tact app icon.
 
 (When referring to the user image that appears in the chat list, use [profile picture](#profile-picture).)
 
@@ -58,7 +57,8 @@ Use [picture](#picture) instead _(Sounds more technical than necessary.)_.
 
 ### in Tact
 
-Use “in” when you mean a specific Tact client app _(on iOS or macOS)_.  
+Use “in” when you mean a specific Tact client app _(on iOS or macOS)_.
+
 > Go to **Settings** in Tact to change your profile picture.
 
 — When referring to Tact as a platform, use “[on Tact](#on-tact)”.
@@ -74,6 +74,7 @@ Regular participant in a chat. See [owner](#owner).
 ### mute
 
 Disable notifications in a chat. See [unmute](#unmute).
+
 <!-- Muted chats don’t count as unread on the app icon’s unread badge. -->
 
 ### on Tact
@@ -118,7 +119,7 @@ Users “sign in” to iCloud _(not to Tact)_.
 
 ### sync indicator
 
-UI element that appears above the chat list to show when Tact is fetching the latest changes from iCloud. 
+UI element that appears above the chat list to show when Tact is fetching the latest changes from iCloud.
 
 Depending on platform and state, this may be a graphic element like a progress bar, spinner, or circular arrows ↻ or a text label or tooltip that appears on touch or hover.
 
