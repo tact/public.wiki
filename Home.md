@@ -16,4 +16,6 @@
 
 [[8. Settings]]
 
+[[9. Reporting bugs]]
+
 [[Glossary]]
