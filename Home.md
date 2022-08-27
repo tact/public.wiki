@@ -1,4 +1,4 @@
-👋 Welcome to the Tact wiki.
+👋 Welcome to the Tact user guide.
 
 [[1. Getting started]]
 
