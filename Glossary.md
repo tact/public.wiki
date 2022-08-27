@@ -47,7 +47,7 @@ People you’re connected to on Tact. These are people you share at least one ch
 
 ### group, group chat
 
-Tact groups, or group chats, are a way for more than one person to chat with each other. A group chat always has one owner—the person who creates the chat. Tact has different kinds of group chats. See the [group chats](3._Group_chats) chapter of the user guide for details.
+Tact groups, or group chats, are a way for more than one person to chat with each other. A group chat always has one owner—the person who creates the chat. Tact has different kinds of group chats. See the [group chats](3.-Group-chats) chapter of the user guide for details.
 
 ### icon
 
