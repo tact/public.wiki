@@ -49,11 +49,15 @@ People you’re connected to on Tact. These are people you share at least one ch
 
 Tact groups, or group chats, are a way for more than one person to chat with each other. A group chat always has one owner—the person who creates the chat. Tact has different kinds of group chats. See the [group chats](3.-Group-chats) chapter of the user guide for details.
 
+### group icon
+
+An optional icon that group chats can have, representing the group with an emoji character.
+
 ### icon
 
 Use only to refer to the Tact app icon.
 
-(When referring to the user image that appears in the chat list, use [profile picture](#profile-picture).)
+(When referring to the user image that appears in the chat list, use [profile picture](#profile-picture). When referring to the icon in group chats, use [group icon](#group-icon).)
 
 ### ~~image~~
 
